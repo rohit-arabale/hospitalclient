@@ -334,7 +334,7 @@ export const FlowAuth: React.FC<FlowAuthProps> = ({ onLogin }) => {
 
                 <div className="text-center mt-4 border-t border-slate-100 pt-4">
                      <p className="text-sm text-slate-500">
-                        {isSignUp ? "Already have an account?" : "New to MediGuard?"}
+                        {isSignUp ? "Already have an account?" : "New to mediCURE?"}
                         <button 
                           onClick={() => setIsSignUp(!isSignUp)}
                           className="font-bold text-blue-600 ml-2 hover:underline"

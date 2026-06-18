@@ -27,7 +27,7 @@ export default function App() {
   // ✅ DARK MODE STATE
   const [darkMode, setDarkMode] = useState(() => {
     if (typeof window !== 'undefined') {
-        const savedTheme = localStorage.getItem('mediguard-theme');
+        const savedTheme = localStorage.getItem('mediCURE-theme');
         return savedTheme ? savedTheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
     }
     return false;
@@ -37,10 +37,10 @@ export default function App() {
   useEffect(() => {
     if (darkMode) {
       document.documentElement.classList.add('dark');
-      localStorage.setItem('mediguard-theme', 'dark');
+      localStorage.setItem('mediCURE-theme', 'dark');
     } else {
       document.documentElement.classList.remove('dark');
-      localStorage.setItem('mediguard-theme', 'light');
+      localStorage.setItem('mediCURE-theme', 'light');
     }
   }, [darkMode]);
 
@@ -152,7 +152,7 @@ export default function App() {
                 <div className="bg-blue-600 p-2 rounded-lg">
                    <Stethoscope className="w-6 h-6 text-white" />
                 </div>
-                <h1 className="text-xl font-bold text-slate-800 dark:text-white">MediGuard <span className="text-blue-600 dark:text-blue-400">Pro</span></h1>
+                <h1 className="text-xl font-bold text-slate-800 dark:text-white">mediCURE <span className="text-blue-600 dark:text-blue-400">Pro</span></h1>
              </div>
              
              <div className="flex items-center gap-3">
@@ -184,7 +184,7 @@ export default function App() {
              <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
                 <div className="flex items-center gap-2">
                    <ShieldCheck className="w-6 h-6 text-teal-200" />
-                   <h1 className="text-xl font-bold">MediGuard <span className="text-teal-200">Connect</span></h1>
+                   <h1 className="text-xl font-bold">mediCURE <span className="text-teal-200">Connect</span></h1>
                 </div>
                 <div className="flex items-center gap-3">
                     <div className="hidden md:block opacity-90"><GoogleTranslateWidget /></div> {/* ✅ Translator Added */}
@@ -287,8 +287,8 @@ export default function App() {
             <div className="bg-teal-600 p-2 rounded-lg">
                <HeartPulse className="w-6 h-6 text-white" />
             </div>
-            <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-blue-600 dark:from-teal-400 dark:to-blue-400 hidden md:block">MediGuard AI</h1>
-            <h1 className="text-xl font-bold text-teal-600 dark:text-teal-400 md:hidden">MediGuard</h1>
+            <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-blue-600 dark:from-teal-400 dark:to-blue-400 hidden md:block">mediCURE AI</h1>
+            <h1 className="text-xl font-bold text-teal-600 dark:text-teal-400 md:hidden">mediCURE</h1>
           </div>
           
           <div className="flex items-center gap-3">

@@ -33,7 +33,7 @@ export const AuthScreen: React.FC<AuthProps> = ({ onLogin }) => {
             {isSignUp ? "Create Account" : "Welcome Back"}
           </h2>
           <p className="text-slate-500 text-sm mt-2">
-            Sign in to MediGuard AI
+            Sign in to mediCURE AI
           </p>
         </div>
 
@@ -107,7 +107,7 @@ export const AuthScreen: React.FC<AuthProps> = ({ onLogin }) => {
         {/* Toggle Login/Signup */}
         <div className="mt-6 text-center pt-6 border-t border-slate-100">
           <p className="text-slate-500 text-sm">
-            {isSignUp ? "Already have an account?" : "New to MediGuard AI?"}
+            {isSignUp ? "Already have an account?" : "New to mediCURE AI?"}
             <button 
               onClick={() => setIsSignUp(!isSignUp)}
               className="font-bold text-blue-600 ml-2 hover:underline"
